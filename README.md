@@ -1,9 +1,15 @@
-- 👋 Hi, I’m @jgroyo
-- 👀 I’m interested in devops, cloud, basketball.
-- 🌱 I’m currently learning cloud, devops, project management
-- 📫 How to reach me: open a pull request.
+### Hi, I'm Jesús 👋
 
-<!---
-jgroyo/jgroyo is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**E2E CI/CD & Automation Architect** — GitOps · Flux · Kubernetes · Platform Engineering
+
+20+ years in telecom/IT. I help a large product portfolio move from imperative
+pipelines to **GitOps with Flux** at enterprise scale: reusable platforms,
+continuous delivery & testing, DevSecOps, and AI in the software lifecycle
+(OpenTelemetry, MCP, agent skills).
+
+- 🏗️ Focus: GitOps reference pipelines, platform engineering / IDP, Kubernetes, CI/CD
+- 🎤 Co-presenting *"From Helmfile to Flux: GitOps for Telco at Enterprise Scale"* at **FluxCon / KubeCon NA 2026**
+- 💬 Ask me about: Flux, GitOps at scale, CI/CD, release engineering, DevSecOps
+- 🔗 [LinkedIn](https://www.linkedin.com/in/jgroyo/)
+
+*Opinions are my own.*
