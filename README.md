@@ -8,8 +8,6 @@ continuous delivery & testing, DevSecOps, and AI in the software lifecycle
 (OpenTelemetry, MCP, agent skills).
 
 - 🏗️ Focus: GitOps reference pipelines, platform engineering / IDP, Kubernetes, CI/CD
-- 🎤 Co-presenting *"From Helmfile to Flux: GitOps for Telco at Enterprise Scale"* at **FluxCon / KubeCon NA 2026**
+- 🎤 Co-presenting  *From Helmfile to Flux: GitOps for Telco at Enterprise Scale](https://www.youtube.com/watch?v=vsTiCnJws1Y)* at **FluxCon / KubeCon NA 2026**
 - 💬 Ask me about: Flux, GitOps at scale, CI/CD, release engineering, DevSecOps
 - 🔗 [LinkedIn](https://www.linkedin.com/in/jgroyo/)
-
-*Opinions are my own.*
